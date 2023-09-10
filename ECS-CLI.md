@@ -1,4 +1,4 @@
-### [ECS-CLI](https://github.com/aws/amazon-ecs-cli)
+### [ECS CLI](https://github.com/aws/amazon-ecs-cli)
 
 `ecs-cli`는 주로 Docker Compose 파일을 ECS Task Definition으로 변환하고 관련된 작업을 수행하는데 사용됩니다.  
 클러스터 목록 조회와 같은 작업은 일반 AWS CLI나 AWS Management Console에서 수행하는 것이 더 적합합니다.  
